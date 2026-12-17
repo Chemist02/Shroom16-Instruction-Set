@@ -84,8 +84,7 @@ private:
 	static void END(BYTE, BYTE, BYTE, BYTE, WORD, WORD);
 	static void CHARSET(BYTE, BYTE rreada, BYTE, BYTE, WORD immed, WORD);
 	static void KEYIN(BYTE rdest, BYTE, BYTE, BYTE, WORD, WORD);
-	static void PXSET(BYTE, BYTE rreada, BYTE rreadb, BYTE, WORD immed, WORD);
-	static void CLRSCRN(BYTE, BYTE, BYTE, BYTE, WORD, WORD);
+	static void SCREEN(BYTE, BYTE rreada, BYTE rreadb, BYTE, WORD immed, WORD);
 private:
 	// Vector of binary instructions.
 	static std::vector<Instruction> instructionMemory;

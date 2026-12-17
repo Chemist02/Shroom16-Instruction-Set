@@ -54,14 +54,13 @@ Processor::opcodeToInstructionMap = {
 	{0b010111, Processor::JGT},
 	{0b011000, Processor::CALL},
 	{0b011001, Processor::JR},
-	{0b011010, Processor::RANDOM},
-	{0b011011, Processor::IN},
-	{0b011100, Processor::OUT},
-	{0b011101, Processor::END},
-	{0b011110, Processor::CHARSET},
-	{0b011111, Processor::KEYIN},
-	{0b100000, Processor::PXSET},
-	{0b100001, Processor::CLRSCRN}
+	{0b011010, Processor::IN},
+	{0b011011, Processor::OUT},
+	{0b011100, Processor::END},
+	{0b011101, Processor::CHARSET},
+	{0b011110, Processor::KEYIN},
+	{0b011111, Processor::SCREEN},
+	{0b100000, Processor::RANDOM}
 };
 
 // True if we are at a breakpoint.
@@ -168,15 +167,16 @@ void Processor::runNextTask() {
 	if (Processor::programCounter >= Processor::instructionMemory.size()) {
 		std::cout << "End of program" << std::endl;
 	}
-
-	// Check if at breakpoint.
-	int16_t lineNum = Processor::instructionMemory[programCounter].getLineNum();
-	if (breakpoints.contains(lineNum)) {
-		std::cout << "\nHit breakpoint at line " << lineNum << "\n>>" << std::endl;
-		isBroken = true;
-	}
-	else if (isBroken) {
-		std::cout << "\nStepped to line " << lineNum << "\n>>" << std::endl;
+	else {
+		// Check if at breakpoint (if in instruction range).
+		int16_t lineNum = Processor::instructionMemory[programCounter].getLineNum();
+		if (breakpoints.contains(lineNum)) {
+			std::cout << "\nHit breakpoint at line " << lineNum << "\n>>" << std::endl;
+			isBroken = true;
+		}
+		else if (isBroken) {
+			std::cout << "\nStepped to line " << lineNum << "\n>>" << std::endl;
+		}
 	}
 }
 
@@ -370,14 +370,7 @@ void Processor::KEYIN(BYTE rdest, BYTE, BYTE, BYTE, WORD, WORD) {
 	RegisterFile::write(rdest, Processor::currentKeypadState);
 }
 
-void Processor::PXSET(BYTE, BYTE rreada, BYTE rreadb, BYTE, WORD immed, WORD) {
+void Processor::SCREEN(BYTE, BYTE rreada, BYTE rreadb, BYTE, WORD immed, WORD) {
+	// TODO: update to new semantics
 	PixelScreen::setPixel(RegisterFile::read(rreada), RegisterFile::read(rreadb), (bool)immed);
-}
-
-void Processor::CLRSCRN(BYTE, BYTE, BYTE, BYTE, WORD, WORD) {
-	for (unsigned int y = 0; y < SCREEN_HEIGHT; y++) {
-		for (unsigned int x = 0; x < SCREEN_WIDTH; x++) {
-			PixelScreen::setPixel(x, y, false);
-		}
-	}
 }

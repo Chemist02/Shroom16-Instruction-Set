@@ -44,7 +44,7 @@ jmp main
 	sw $g1 $sp -2
 	sw $g2 $sp -3
 	
-	# $g2 will bw our stand in for $wr
+	# $g2 will be our stand in for $wr
 	add $g2 $wr $zero
 
 	# Shift $wr into $g24 until we run out of ones. Then shift the rest 

@@ -74,14 +74,13 @@ static const std::map<std::string, unsigned int> mnemonicToOpcodeMap = {
 	{"jgt", 0b010111},
 	{"call", 0b011000},
 	{"jr", 0b011001},
-	{"random", 0b011010},
-	{"?in", 0b011011},
-	{"?out", 0b011100},
-	{"?end", 0b011101},
-	{"?charset", 0b011110},
-	{"?keyin", 0b011111},
-	{"?pxset", 0b100000},
-	{"?clrscrn", 0b100001}
+	{"?in", 0b011010},
+	{"?out", 0b011011},
+	{"?end", 0b011100},
+	{"?charset", 0b011101},
+	{"?keyin", 0b011110},
+	{"?screen", 0b011111},
+	{"?random", 0b100000},
 };
 
 #endif
