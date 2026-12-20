@@ -27,6 +27,25 @@
 #include "zlib.h"
 #include "IMemSchemConstants.h"
 
+// Takes file stream pointing to first line after ;begin_mem_seg. Returns vector of values that will be placed into
+// data memory as a segment.
+std::vector<std::string> (std::ifstream &sourceFile, unsigned int &lineNumber) {
+	// Current line of file.
+	std::string line;
+	
+
+	while (std::getline(sourceFile, line)) {
+		Parser::stripComment(line);
+		// Parse line to examine its formatted components.
+		std::vector<std::string> parsedLine;
+		Parser::parseLine(line, parsedLine);
+
+	}
+
+	// If we get this far, we never saw ;end_mem_seg, so we throw syntax error
+	throw std::runtime_error("begin_mem_seg diretive requires matching end_mem_seg.");
+}
+
 // Passes over source code file recording constants and labels as they come up into their respective InstructionWriter
 // static maps. This can be thought of the first pass over the source code. Takes in a ifstream referring to the source
 // code file.
