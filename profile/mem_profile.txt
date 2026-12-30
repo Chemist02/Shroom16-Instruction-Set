@@ -1,0 +1,2892 @@
+[14:45:38] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:39] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:40] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:42] [Server thread/INFO]: [@] Pressed Start!
+
+[14:45:42] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:43] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:44] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:45] [Server thread/INFO]: [@] running addi
+
+[14:45:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:46] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:47] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:48] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:51] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:52] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:45:53] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:53] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:45:54] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:54] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:54] [Server thread/INFO]: [@] writing to register!
+
+[14:45:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:56] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:58] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:45:59] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:00] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:01] [Server thread/INFO]: [@] updating pc!
+
+[14:46:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:02] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:03] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:04] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:06] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:07] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:07] [Server thread/INFO]: [@] running addi
+
+[14:46:07] [Server thread/INFO]: [@] mem in changed
+
+[14:46:08] [Server thread/INFO]: [@] mem in changed
+
+[14:46:08] [Server thread/INFO]: [@] mem in changed
+
+[14:46:08] [Server thread/INFO]: [@] mem in changed
+
+[14:46:08] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:10] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:10] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:10] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:10] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:10] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:10] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:10] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:10] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:10] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:10] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:10] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:10] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:11] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:12] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:12] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:12] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:13] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:13] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:13] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:13] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:13] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:13] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:14] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:15] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:16] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:17] [Server thread/INFO]: [@] writing to register!
+
+[14:46:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:18] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:19] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:20] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:22] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:23] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:24] [Server thread/INFO]: [@] updating pc!
+
+[14:46:24] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:26] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:27] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:28] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:30] [Server thread/INFO]: [@] mem in changed
+
+[14:46:30] [Server thread/INFO]: [@] running addi
+
+[14:46:30] [Server thread/INFO]: [@] mem in changed
+
+[14:46:30] [Server thread/INFO]: [@] mem in changed
+
+[14:46:30] [Server thread/INFO]: [@] mem in changed
+
+[14:46:30] [Server thread/INFO]: [@] mem in changed
+
+[14:46:30] [Server thread/INFO]: [@] mem in changed
+
+[14:46:30] [Server thread/INFO]: [@] mem in changed
+
+[14:46:30] [Server thread/INFO]: [@] mem in changed
+
+[14:46:30] [Server thread/INFO]: [@] mem in changed
+
+[14:46:30] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:31] [Server thread/INFO]: [@] mem in changed
+
+[14:46:32] [Server thread/INFO]: [@] mem in changed
+
+[14:46:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:34] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:35] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:35] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:36] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:36] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:36] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:36] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:36] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:36] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:36] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:36] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:36] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:36] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:36] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:37] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:38] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:38] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:38] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:38] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:38] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:38] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:38] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:39] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:39] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:39] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:39] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:39] [Server thread/INFO]: [@] writing to register!
+
+[14:46:39] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:40] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:42] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:43] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:44] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:46] [Server thread/INFO]: [@] updating pc!
+
+[14:46:46] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:47] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:48] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:51] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:52] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:52] [Server thread/INFO]: [@] running sw
+
+[14:46:52] [Server thread/INFO]: [@] mem in changed
+
+[14:46:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:54] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:56] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:57] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:57] [Server thread/INFO]: [@] reg file input line changed
+
+[14:46:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:58] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:59] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:46:59] [Server thread/INFO]: [@] ALU output changed
+
+[14:46:59] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:00] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:00] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:00] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:00] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:00] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:00] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:01] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:01] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:01] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:01] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:01] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:01] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:01] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:01] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:01] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:01] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:01] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:02] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:03] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:04] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:06] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:07] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:08] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:10] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:11] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:12] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:14] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:15] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:16] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:18] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:19] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:20] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:22] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:23] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:24] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:26] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:27] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:28] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:30] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:31] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:32] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:34] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:35] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:36] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:36] [Server thread/INFO]: [@] writing to data memory!
+
+[14:47:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:38] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:39] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:40] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:42] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:43] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:43] [Server thread/INFO]: [@] updating pc!
+
+[14:47:44] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:46] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:47] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:48] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:49] [Server thread/INFO]: [@] running sw
+
+[14:47:49] [Server thread/INFO]: [@] mem in changed
+
+[14:47:49] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:50] [Server thread/INFO]: [@] mem in changed
+
+[14:47:51] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:52] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:53] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:54] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:56] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:57] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:57] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:57] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:57] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:57] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:57] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:57] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:58] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:58] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:58] [Server thread/INFO]: [@] ALU output changed
+
+[14:47:58] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:58] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:58] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:58] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:58] [Server thread/INFO]: [@] reg file input line changed
+
+[14:47:58] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:47:59] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:00] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:02] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:03] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:04] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:06] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:07] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:08] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:10] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:11] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:12] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:14] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:15] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:16] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:18] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:19] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:20] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:22] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:23] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:24] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:26] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:27] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:28] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:30] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:31] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:32] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:33] [Server thread/INFO]: [@] writing to data memory!
+
+[14:48:34] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:35] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:36] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:38] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:39] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:40] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:40] [Server thread/INFO]: [@] updating pc!
+
+[14:48:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:42] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:43] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:44] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:46] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:46] [Server thread/INFO]: [@] running sw
+
+[14:48:47] [Server thread/INFO]: [@] mem in changed
+
+[14:48:47] [Server thread/INFO]: [@] mem in changed
+
+[14:48:47] [Server thread/INFO]: [@] mem in changed
+
+[14:48:47] [Server thread/INFO]: [@] mem in changed
+
+[14:48:47] [Server thread/INFO]: [@] mem in changed
+
+[14:48:47] [Server thread/INFO]: [@] mem in changed
+
+[14:48:47] [Server thread/INFO]: [@] mem in changed
+
+[14:48:47] [Server thread/INFO]: [@] mem in changed
+
+[14:48:47] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:48] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:51] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:51] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:51] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:51] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:51] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:51] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:51] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:52] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:52] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:52] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:52] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:52] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:52] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:52] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:52] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:52] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:52] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:52] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:54] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:55] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:55] [Server thread/INFO]: [@] ALU output changed
+
+[14:48:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:56] [Server thread/INFO]: [@] reg file input line changed
+
+[14:48:56] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:56] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:58] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:48:59] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:00] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:02] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:03] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:04] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:06] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:07] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:08] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:10] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:11] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:12] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:14] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:15] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:16] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:18] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:19] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:20] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:22] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:23] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:24] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:26] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:27] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:28] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:30] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:31] [Server thread/INFO]: [@] writing to data memory!
+
+[14:49:31] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:32] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:34] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:35] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:36] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:37] [Server thread/INFO]: [@] updating pc!
+
+[14:49:38] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:39] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:40] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:42] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:43] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:43] [Server thread/INFO]: [@] running lw
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:44] [Server thread/INFO]: [@] mem in changed
+
+[14:49:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:46] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:46] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:46] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:46] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:47] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:47] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:47] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:47] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:49:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:49] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:49:51] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:52] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:54] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:56] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:58] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:49:59] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:00] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:02] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:03] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:04] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:06] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:07] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:08] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:10] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:11] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:12] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:14] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:15] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:16] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:18] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:19] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:20] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:22] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:23] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:24] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:26] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:27] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:28] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:28] [Server thread/INFO]: [@] writing to register!
+
+[14:50:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:30] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:31] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:32] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:34] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:35] [Server thread/INFO]: [@] updating pc!
+
+[14:50:35] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:36] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:38] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:39] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:40] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:41] [Server thread/INFO]: [@] running lw
+
+[14:50:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:42] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:43] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:44] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:46] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:47] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:48] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:50:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:50:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:50:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:50] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:51] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:51] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:51] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:51] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:51] [Server thread/INFO]: [@] reg file input line changed
+
+[14:50:51] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:52] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:54] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:56] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:58] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:50:59] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:00] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:02] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:03] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:04] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:06] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:07] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:08] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:10] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:11] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:12] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:14] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:15] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:16] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:18] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:19] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:20] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:22] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:23] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:24] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:25] [Server thread/INFO]: [@] writing to register!
+
+[14:51:26] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:27] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:28] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:30] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:31] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:32] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:32] [Server thread/INFO]: [@] updating pc!
+
+[14:51:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:34] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:35] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:36] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:36] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:38] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:38] [Server thread/INFO]: [@] running lw
+
+[14:51:39] [Server thread/INFO]: [@] mem in changed
+
+[14:51:39] [Server thread/INFO]: [@] mem in changed
+
+[14:51:39] [Server thread/INFO]: [@] mem in changed
+
+[14:51:39] [Server thread/INFO]: [@] mem in changed
+
+[14:51:39] [Server thread/INFO]: [@] mem in changed
+
+[14:51:39] [Server thread/INFO]: [@] mem in changed
+
+[14:51:39] [Server thread/INFO]: [@] mem in changed
+
+[14:51:39] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:39] [Server thread/INFO]: [@] mem in changed
+
+[14:51:40] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:40] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:42] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:42] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:43] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:43] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:43] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:44] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:44] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:44] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:44] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:44] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:44] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:44] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:45] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:46] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:46] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:46] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:46] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:46] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:46] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:46] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:46] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:47] [Server thread/INFO]: [@] ALU output changed
+
+[14:51:48] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:51:48] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:51] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:52] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:54] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:56] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:58] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:51:59] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:00] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:02] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:03] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:04] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:06] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:07] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:08] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:10] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:11] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:12] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:14] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:15] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:16] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:18] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:19] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:20] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:22] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:23] [Server thread/INFO]: [@] writing to register!
+
+[14:52:23] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:24] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:26] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:27] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:28] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:29] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:30] [Server thread/INFO]: [@] updating pc!
+
+[14:52:30] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:31] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:32] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:33] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:34] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:35] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:36] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:36] [Server thread/INFO]: [@] running ?out
+
+[14:52:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:38] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:39] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:39] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:39] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:39] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:39] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:39] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:39] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:39] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:39] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:39] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:40] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] ALU output changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] reg file input line changed
+
+[14:52:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:42] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:43] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:44] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:46] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:47] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:48] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:51] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:52] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:54] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:56] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:58] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:52:59] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:00] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:02] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:03] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:04] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:06] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:07] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:08] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:10] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:11] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:12] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:14] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:15] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:16] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:18] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:19] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:20] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:20] [Server thread/INFO]: [@] writing to numeric screen out!
+
+[14:53:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:22] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:23] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:24] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:25] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:26] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:27] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:28] [Server thread/INFO]: [@] updating pc!
+
+[14:53:28] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:30] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:32] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:35] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:36] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5190ms or 103 ticks behind
+
+[14:53:37] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:38] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:40] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:41] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:42] [Server thread/INFO]: [@] mem in changed
+
+[14:53:42] [Server thread/INFO]: [@] mem in changed
+
+[14:53:43] [Server thread/INFO]: [@] mem in changed
+
+[14:53:43] [Server thread/INFO]: [@] running ?in
+
+[14:53:43] [Server thread/INFO]: [@] mem in changed
+
+[14:53:43] [Server thread/INFO]: [@] mem in changed
+
+[14:53:43] [Server thread/INFO]: [@] mem in changed
+
+[14:53:43] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:43] [Server thread/INFO]: [@] mem in changed
+
+[14:53:43] [Server thread/INFO]: [@] mem in changed
+
+[14:53:45] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:46] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:46] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:47] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] reg file input line changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:48] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:49] [Server thread/INFO]: [@] ALU output changed
+
+[14:53:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:49] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:50] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:51] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:51] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:52] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:53] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:54] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:55] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:56] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:57] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:58] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:59] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:53:59] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:00] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:01] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:02] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:03] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:03] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:04] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:05] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:06] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:07] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:07] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:08] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:09] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:10] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:11] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:11] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:12] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:13] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:14] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:15] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:15] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:16] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:17] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:18] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:19] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:19] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:20] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:21] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:22] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:23] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:23] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:24] [Server thread/INFO]: [@] <profile clock tick>
+
+[14:54:25] [Server thread/INFO]: [@] <profile clock tick>
+

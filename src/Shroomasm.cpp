@@ -29,17 +29,22 @@
 
 // Takes file stream pointing to first line after ;begin_mem_seg. Returns vector of values that will be placed into
 // data memory as a segment.
-std::vector<std::string> (std::ifstream &sourceFile, unsigned int &lineNumber) {
+std::vector<std::string> getMemSegmentValues(std::ifstream &sourceFile, unsigned int &lineNumber) {
 	// Current line of file.
 	std::string line;
+	std::vector<std::string> values;
 	
-
 	while (std::getline(sourceFile, line)) {
 		Parser::stripComment(line);
+
 		// Parse line to examine its formatted components.
 		std::vector<std::string> parsedLine;
 		Parser::parseLine(line, parsedLine);
-
+		
+		// Check for end 
+		if (parsedLine.size() == 1 && parsedLine[0] == "end_mem_seg") {
+			return values;
+		}
 	}
 
 	// If we get this far, we never saw ;end_mem_seg, so we throw syntax error
