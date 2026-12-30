@@ -1,9 +1,47 @@
 import sys
+import time
+import subprocess
 from getpass import getpass
 
 from end_to_end_utils import InGameRegisterFile
 from end_to_end_utils import InGamePC
 from end_to_end_utils import Shroom16GameWorldConnector
+
+POLL_RATE_SECONDS = 1.0
+
+def getEmuPCValue(emuProcess):
+    emuProcess.stdin.write(f"some command to get pc value")
+    emuProcess.stdin.flush()
+    return int(emuProcess.stdout.readline().strip())
+
+def getEmuRegValue(emuProcess, regName):
+    emuProcess.stdin.write(f"some command to get {regName} value\n")    
+    emuProcess.stdin.flush()
+    return int(emuProcess.stdout.readline().strip())
+
+
+def compareProgramState(emuProcess,  inGameRegFile):
+    #Check that PC matches:
+    emuPCValue = getEmuPCValue(emuProcess)
+    gamePCValue = inGameRegFile.getPCValue()
+    if emuPCValue != gamePCValue:
+        print(f"ERROR DETECTED! PC has value [{emuPCValue}] in the emulator but value [{gamePCValue}] in game.")
+        return -1
+
+    for regName in InGameRegFile.registerNameToIndexDict
+        emuRegValue = getEmuRegValue(emuProcess, regName)
+        gameRegValue = inGameRegFile.getRegisterValue(regName)
+        if emuRegValue != gameRegValue:
+            print(f"ERROR DETECTED! Register {regName} has value [{emuRegValue}] in the emulator but value [{gameRegValue}] in game.")
+            return -1
+    print("Program States match")
+    return gamePCValue
+
+def terminateEmulator():
+    print("Terminating emulator")
+    emuProcess.terminate()
+    emuProcess.wait()
+    return true 
 
 if (__name__ == "__main__"):
     if (len(sys.argv) != 4):
@@ -19,7 +57,42 @@ if (__name__ == "__main__"):
     inGameRegFile = InGameRegisterFile(gameConnector)
     inGamePC = InGamePC(gameConnector)
 
+    print("Initial game state:")
     for regName in inGameRegFile.registerNameToIndexDict.keys():
         print(regName, inGameRegFile.getRegisterValue(regName))
 
-    print("PC:", inGamePC.getPCValue())
+    pcValue = inGamePC.getPCValue()
+    print("PC:", pcValue)
+    
+    #Here, we should start up the emulator in debug mode and check that the initial state in the emulator matches the current state of the register file
+    #If not, print a message explaining the difference and exit
+    emuProcess = subprocess.Popen(
+        [
+            emuBinPath,
+            "-s"
+        ],
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+        bufsize=1
+    )
+
+    if compareRegisterFileState(emuProcess, inGameRegFile) == -1:
+        print(f"Initial states don't match. Reset your register file and reset PC and try again")
+        terminateEmulator(emuProcess)
+        sys.exit()
+
+    while True:
+        print("Polling PC status")
+        currPC = inGamePC.getPCValue()
+        if (currPC != pcValue)
+            print("PC change detected, snapshotting:")
+            time.sleep(0.5) #wait for PC value to stabilize, in case we caught it in the middle of updating
+            currPC = compareRegisterFileState(emuProcess, inGameRegFile):
+            if currPC == -1:
+                terminateEmulator(emuProcess)
+                sys.exit()
+
+        #check if the emulator has reached end and therefore exited. if so, we also exit
+        time.sleep(1)
