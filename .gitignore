@@ -23,7 +23,7 @@
 *.mod
 *.smod
 
-# Compiled Static libraries
+# Compiled static libraries
 *.lai
 *.la
 *.a
@@ -33,3 +33,7 @@
 *.exe
 *.out
 *.app
+
+# Python artifacts
+*/__pycache__/*
+*.pyc

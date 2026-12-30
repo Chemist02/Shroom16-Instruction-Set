@@ -1,2 +1,3 @@
 from .InGameRegisterFile import InGameRegisterFile
+from .InGamePC import InGamePC
 from .Shroom16GameWorldConnector import Shroom16GameWorldConnector

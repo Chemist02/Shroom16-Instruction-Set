@@ -2,6 +2,7 @@ import sys
 from getpass import getpass
 
 from end_to_end_utils import InGameRegisterFile
+from end_to_end_utils import InGamePC
 from end_to_end_utils import Shroom16GameWorldConnector
 
 if (__name__ == "__main__"):
@@ -16,6 +17,9 @@ if (__name__ == "__main__"):
 
     gameConnector = Shroom16GameWorldConnector(serverIP, serverPort, serverPassword)
     inGameRegFile = InGameRegisterFile(gameConnector)
+    inGamePC = InGamePC(gameConnector)
 
     for regName in inGameRegFile.registerNameToIndexDict.keys():
         print(regName, inGameRegFile.getRegisterValue(regName))
+
+    print("PC:", inGamePC.getPCValue())

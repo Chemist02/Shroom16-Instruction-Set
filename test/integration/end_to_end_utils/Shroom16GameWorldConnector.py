@@ -14,7 +14,7 @@ class Shroom16GameWorldConnector:
         isLitTorch = self.rconClient.run(f"execute if block {x} {y} {z} minecraft:redstone_wall_torch[lit=true]") == "Test passed"
         isOffTorch = not(isLitTorch) and (self.rconClient.run(f"execute if block {x} {y} {z} minecraft:redstone_wall_torch[lit=false]") == "Test passed")
 
-        assert(not(isLitTorch or isOffTorch), "Error: location", x, y, z, "is not a redstone wall torch!")
+        assert (isLitTorch or isOffTorch), f"Error: location {x} {y} {z} is not a redstone wall torch!"
 
         return isLitTorch
 
