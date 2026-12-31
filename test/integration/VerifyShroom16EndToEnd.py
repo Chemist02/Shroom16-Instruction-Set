@@ -10,21 +10,24 @@ from end_to_end_utils import Shroom16GameWorldConnector
 POLL_RATE_SECONDS = 1.0
 
 def getEmuPCValue(emuProcess):
-    emuProcess.stdin.write(f"some command to get pc value")
+    emuProcess.stdin.write(f"pc\n")
     emuProcess.stdin.flush()
-    return int(emuProcess.stdout.readline().strip())
+    result = emuProcess.stdout.readline().strip().replace(">> ", "")
+    print("PC result:", result)
+    return int(result)
 
 def getEmuRegValue(emuProcess, regName):
-    emuProcess.stdin.write(f"some command to get {regName} value\n")    
+    emuProcess.stdin.write(f"reg {regName}\n")    
     emuProcess.stdin.flush()
-    return int(emuProcess.stdout.readline().strip())
+    result = emuProcess.stdout.readline().strip().replace(">> ", "")
+    print("Reg result:", result)
+    return int(result, 16)
 
 def advanceEmuState(emuProcess):
-    emuProcess.stdin.write(f"some command to step Emulator to next state\n")    
+    emuProcess.stdin.write(f"next\n")    
     emuProcess.stdin.flush()
     #read response from Emu and do nothing
-    emuProcess.stdout.readline()
-
+    #emuProcess.stdout.readline()
 
 def compareProgramState(emuProcess,  inGameRegFile):
     #Check that PC matches:
@@ -34,7 +37,7 @@ def compareProgramState(emuProcess,  inGameRegFile):
         print(f"ERROR DETECTED! PC has value [{emuPCValue}] in the emulator but value [{gamePCValue}] in game.")
         return -1
 
-    for regName in InGameRegFile.registerNameToIndexDict
+    for regName in InGameRegFile.registerNameToIndexDict:
         emuRegValue = getEmuRegValue(emuProcess, regName)
         gameRegValue = inGameRegFile.getRegisterValue(regName)
         if emuRegValue != gameRegValue:
@@ -50,15 +53,31 @@ def terminateEmulator():
     return true 
 
 if (__name__ == "__main__"):
-    if (len(sys.argv) != 4):
-        print("Expected usage: python VerifyShroom16EndToEnd <emulator binary file path> <rcon server ip address> <rcon server port>")
+    if (len(sys.argv) != 5):
+        print("Expected usage: python VerifyShroom16EndToEnd <emulator binary file path> <program binary path> <rcon server ip address> <rcon server port>")
         exit()
 
     emuBinPath = sys.argv[1]
-    serverIP = sys.argv[2]
-    serverPort = int(sys.argv[3])
+    programBinPath = sys.argv[2]
+    serverIP = sys.argv[3]
+    serverPort = int(sys.argv[4])
     serverPassword = getpass("Password for Minecraft rcon server:")
 
+    emuProcess = subprocess.Popen(
+        [
+            emuBinPath,
+            programBinPath,
+            "-b",
+            "-n"
+        ],
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+        bufsize=1
+    )
+    #read intro line telling user about the help function
+    emuProcess.stdout.readline()
     gameConnector = Shroom16GameWorldConnector(serverIP, serverPort, serverPassword)
     inGameRegFile = InGameRegisterFile(gameConnector)
     inGamePC = InGamePC(gameConnector)
@@ -75,7 +94,9 @@ if (__name__ == "__main__"):
     emuProcess = subprocess.Popen(
         [
             emuBinPath,
-            "-s"
+            programBinPath,
+            "-b",
+            "-n"
         ],
         stdin=subprocess.PIPE,
         stdout=subprocess.PIPE,
@@ -103,4 +124,4 @@ if (__name__ == "__main__"):
 
 
         #check if the emulator has reached end and therefore exited. if so, we also exit
-        time.sleep(1)
+       time.sleep(1)

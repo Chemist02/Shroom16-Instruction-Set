@@ -429,6 +429,8 @@ void runCommandLoop() {
 						 "pause|p                break program at its current location\n"
 						 "kill                   close emulator\n"
 						 "rewind                 reset program counter\n"
+						 "pc                     print current pc value\n"
+						 "reg <reg name>         print content of specific register\n"
 						 "regs                   print contents of all registers\n"
 						 "mem <address>          print value stored at certain memory address\n"
 					 	 "delete|d <line number> delete breakpoint at line number\n"
@@ -485,6 +487,22 @@ void runCommandLoop() {
 			}
 			Processor::setIsBroken(true);
 			Processor::resetProgramCounter();
+		}
+		else if (command[0] == "pc") {
+			if (command.size() != 1) {
+				std::cout << "'pc' expects no arguments" << std::endl;
+				continue;
+			}
+			std::cout << Processor::getProgramCounter() << std::endl;
+		}
+		else if (command[0] == "reg") {
+			if (command.size() != 2) {
+				std::cout << "'reg' expects one argument" << std::endl;
+				continue;
+			}
+			std::ostringstream hexStream;
+			hexStream << std::hex << RegisterFile::read(registerToBinaryMap.at(command[1]));
+			std::cout << hexStream.str() << std::endl;
 		}
 		else if (command[0] == "regs") {
 			if (command.size() != 1) {
@@ -592,7 +610,6 @@ int main(int argc, char *argv[]) {
 			noGUIMode = true;
 		}
 		else if (!strcmp(argv[i], "-b")) {
-			std::cout << "breaking" << std::endl;
 			Processor::setIsBroken(true);
 		}
 		else if (!strcmp(argv[i], "-t")) {
