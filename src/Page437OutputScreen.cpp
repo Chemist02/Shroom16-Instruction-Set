@@ -16,7 +16,7 @@ Page437OutputScreen::Page437OutputScreen(unsigned int width, unsigned int height
 		for (unsigned int y = 0; y < FONT_IMAGE_HEIGHT; y++) {
 			for (unsigned int x = 0; x < FONT_IMAGE_WIDTH; x++) {
 				// Get the character "sub-image".
-				sf::Image charImage({FONT_WIDTH, FONT_HEIGHT});
+				sf::Image charImage(sf::Vector2u{FONT_WIDTH, FONT_HEIGHT});
 				for (unsigned int yPrime = 0; yPrime < FONT_HEIGHT; yPrime++) {
 					for (unsigned int xPrime = 0; xPrime < FONT_WIDTH; xPrime++) {
 						charImage.setPixel({xPrime, yPrime}, fontImage.getPixel({(x * FONT_WIDTH) + xPrime, (y * FONT_HEIGHT) + yPrime}));

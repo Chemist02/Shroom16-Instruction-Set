@@ -46,7 +46,11 @@ target_link_libraries(shroomemu sfml-graphics)
 # file(RENAME lib/zlib-1.3.2/zconf.h.included lib/zlib-1.3.2/zconf.h)
 
 # copy code page 437 character set png to build directory.
-file(COPY ./assets DESTINATION ${CMAKE_CURRENT_BINARY_DIR})
+add_custom_command(TARGET shroomemu POST_BUILD
+    COMMAND ${CMAKE_COMMAND} -E copy_directory
+        "${CMAKE_CURRENT_SOURCE_DIR}/assets"
+        "$<TARGET_FILE_DIR:shroomemu>/assets"
+)
 
 # add the zlib include directories so that schroomasm can find zlib.h.
 target_include_directories(shroomasm PUBLIC
