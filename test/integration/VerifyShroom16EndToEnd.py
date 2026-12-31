@@ -19,6 +19,12 @@ def getEmuRegValue(emuProcess, regName):
     emuProcess.stdin.flush()
     return int(emuProcess.stdout.readline().strip())
 
+def advanceEmuState(emuProcess):
+    emuProcess.stdin.write(f"some command to step Emulator to next state\n")    
+    emuProcess.stdin.flush()
+    #read response from Emu and do nothing
+    emuProcess.stdout.readline()
+
 
 def compareProgramState(emuProcess,  inGameRegFile):
     #Check that PC matches:
@@ -78,7 +84,7 @@ if (__name__ == "__main__"):
         bufsize=1
     )
 
-    if compareRegisterFileState(emuProcess, inGameRegFile) == -1:
+    if compareProgramState(emuProcess, inGameRegFile) == -1:
         print(f"Initial states don't match. Reset your register file and reset PC and try again")
         terminateEmulator(emuProcess)
         sys.exit()
@@ -89,10 +95,12 @@ if (__name__ == "__main__"):
         if (currPC != pcValue)
             print("PC change detected, snapshotting:")
             time.sleep(0.5) #wait for PC value to stabilize, in case we caught it in the middle of updating
-            currPC = compareRegisterFileState(emuProcess, inGameRegFile):
+            currPC = compareProgramState(emuProcess, inGameRegFile):
             if currPC == -1:
                 terminateEmulator(emuProcess)
                 sys.exit()
+            advanceEmuState(emuProcess)
+
 
         #check if the emulator has reached end and therefore exited. if so, we also exit
         time.sleep(1)
