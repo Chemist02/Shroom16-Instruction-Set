@@ -72,6 +72,8 @@ std::set<int16_t> Processor::breakpoints;
 // Seed our random number generator with the current number of seconds since the Unix epoch.
 std::mt19937 Processor::mt(time(nullptr));
 
+bool Processor::programIsTerminated = false;
+
 const std::string &Processor::getCharDisplay() { 
 	return Processor::charDisplay; 
 }
@@ -111,6 +113,7 @@ void Processor::inputNumber(const std::string &numIn) {
 
 		if (Processor::programCounter >= Processor::instructionMemory.size()) {
 			std::cout << "End of program" << std::endl;
+			Processor::programIsTerminated = true;
 		}
 	}
 }
@@ -352,6 +355,7 @@ void Processor::OUT(BYTE, BYTE rreada, BYTE, BYTE, WORD, WORD) {
 
 void Processor::END(BYTE, BYTE, BYTE, BYTE, WORD, WORD) {
 	std::cout << "End of program" << std::endl;
+	Processor::programIsTerminated = true;
 	// Prevents runNextTask from doing any work.
 	Processor::programCounter = Processor::instructionMemory.size();
 }

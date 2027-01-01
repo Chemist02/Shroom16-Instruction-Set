@@ -23,6 +23,7 @@
 #include <sstream>
 #include <thread>
 #include <mutex>
+#include <condition_variable>
 
 #include "Processor.h"
 #include "OpcodeRegisterMaps.h"
@@ -39,8 +40,10 @@
 #define XHELD sf::Keyboard::isKeyPressed(sf::Keyboard::Key::X)
 
 std::mutex processorMutex;
-bool killed = false;
+// Connected to doForceNextInstructionWhileBroken boolean
+std::condition_variable waitForPCIncrementAfterNextCV;
 bool doForceNextInstructionWhileBroken = false;
+bool killed = false;
 bool doForceKillCommandThread = false;
 float minTimeBetweenInstructions = 0.0;
 
@@ -58,7 +61,7 @@ void runNoGUI() {
 	while (!killed) {
 		// Execute the next task.
 		if ((clock.getElapsedTime() - timeOfLastInstructionExecution).asSeconds() >= minTimeBetweenInstructions) {
-			std::lock_guard<std::mutex> lock(processorMutex);
+			std::unique_lock<std::mutex> lock(processorMutex);
 			// Logic for 'next' debugger command. Forces advancement by exactly one instruction.
 			if (Processor::getIsBroken() && doForceNextInstructionWhileBroken) {
 				Processor::setIsBroken(false);
@@ -77,6 +80,7 @@ void runNoGUI() {
 			if (doForceNextInstructionWhileBroken) {
 				Processor::setIsBroken(true);
 				doForceNextInstructionWhileBroken = false;
+				waitForPCIncrementAfterNextCV.notify_one();
 			}
 			timeOfLastInstructionExecution = clock.getElapsedTime();
 		}
@@ -304,7 +308,7 @@ void runGUI() {
 			
 			// Check for key presses.
 			if (const auto* keyPressed = event->getIf<sf::Event::KeyPressed>()) {
-				std::lock_guard<std::mutex> lock(processorMutex);
+				std::unique_lock<std::mutex> lock(processorMutex);
 				// Handle page switching.
 				if (keyPressed->scancode == sf::Keyboard::Scancode::Num1) {
 					currentPageState = 0u;
@@ -324,7 +328,7 @@ void runGUI() {
 			// Check for text input.
 			const auto* textEntered = event->getIf<sf::Event::TextEntered>();
 			{
-				std::lock_guard<std::mutex> lock(processorMutex);
+				std::unique_lock<std::mutex> lock(processorMutex);
 				if (textEntered && currentPageState == 0u && Processor::isWaitingForInput() && !Processor::getIsBroken()) {
 					if (textEntered->unicode == BACKSPACE && numInText.size() > 0) {
 						numInText.pop_back();
@@ -338,7 +342,7 @@ void runGUI() {
 
 		// Handle keypad input.
 		{
-		std::lock_guard<std::mutex> lock(processorMutex);
+		std::unique_lock<std::mutex> lock(processorMutex);
 		Processor::setCurrentKeypadState(getKeypadState());
 		}
 
@@ -369,7 +373,7 @@ void runGUI() {
 
 		// Execute the next task.
 		if ((clock.getElapsedTime() - timeOfLastInstructionExecution).asSeconds() >= minTimeBetweenInstructions) {
-			std::lock_guard<std::mutex> lock(processorMutex);
+			std::unique_lock<std::mutex> lock(processorMutex);
 			// Logic for 'next' debugger command. Forces advancement by exactly one instruction.
 			if (Processor::getIsBroken() && doForceNextInstructionWhileBroken) {
 				Processor::setIsBroken(false);
@@ -379,6 +383,7 @@ void runGUI() {
 			if (doForceNextInstructionWhileBroken) {
 				Processor::setIsBroken(true);
 				doForceNextInstructionWhileBroken = false;
+				waitForPCIncrementAfterNextCV.notify_one();
 			}
 			timeOfLastInstructionExecution = clock.getElapsedTime();
 		}
@@ -421,7 +426,7 @@ void runCommandLoop() {
 			continue;
 		}
 
-		std::lock_guard<std::mutex> lock(processorMutex);
+		std::unique_lock<std::mutex> lock(processorMutex);
 		if (command[0] == "help") {
 			std::cout << "break|b <line number>  add breakpoint at line number\n"
 						 "next|n                 advance to next line\n"
@@ -458,6 +463,10 @@ void runCommandLoop() {
 				continue;
 			}
 			doForceNextInstructionWhileBroken = true;
+			// Make sure that PC updates before we allow additional debugger commands to get entered,
+			// otherwise they may get stale info from the old value of PC instead of the one from after
+			// the next command is done executing.
+			waitForPCIncrementAfterNextCV.wait(lock, []{ return !doForceNextInstructionWhileBroken; });
 		}
 		else if (command[0] == "kill") {
 			if (command.size() != 1) {
@@ -584,7 +593,20 @@ void runCommandLoop() {
 			std::cout << "Program counter: " << Processor::getProgramCounter() << std::endl;
 			std::cout << "Line number: " << Processor::getCurrentLineNumber() << std::endl;
 		}
+		// Undocumented; used for verification script to see if program terminated.
+		else if (command[0] == "isended") {
+			if (command.size() != 1) {
+				std::cout << "'isended' expects no arguments" << std::endl;
+				continue;
+			}
 
+			if (Processor::isProgramTerminated()) {
+				std::cout << "Program is terminated" << std::endl;
+			}
+			else {
+				std::cout << "Program is still running" << std::endl;
+			}
+		}
 		else {
 			std::cout << "Unknown command " << command[0] << "; type 'help' for list of commands." << std::endl;
 		}

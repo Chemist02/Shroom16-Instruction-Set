@@ -26,6 +26,7 @@ public:
 	static void setCurrentKeypadState(WORD state);
 	static WORD getCurrentKeypadState();
 	static int getNumOfInstructions() { return Processor::instructionMemory.size(); }
+	static bool isProgramTerminated() { return Processor::programIsTerminated; }
 
 	// For allowing program control via debugger.
 	static void setIsBroken(bool isBroken) { Processor::isBroken = isBroken; }
@@ -33,7 +34,10 @@ public:
 	static void addBreakpoint(int16_t lineNum) { breakpoints.insert(lineNum); }
 	static void deleteBreakpoint(int16_t lineNum) { breakpoints.erase(lineNum); }
 	// For 'rewind'
-	static void resetProgramCounter() { programCounter = 0; }
+	static void resetProgramCounter() { 
+		programCounter = 0; 
+		programIsTerminated = false;
+	}
 	// Returns -1 if at end of program.
 	static int getCurrentLineNumber() { return programCounter < Processor::instructionMemory.size() ?
 		Processor::instructionMemory[programCounter].getLineNum() : -1; }
@@ -111,6 +115,7 @@ private:
 	static bool isBroken;
 	// Keeps track of which lines we should stop on for debugger.
 	static std::set<int16_t> breakpoints;
+	static bool programIsTerminated;
 };
 
 #endif
