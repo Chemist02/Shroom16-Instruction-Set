@@ -21,6 +21,7 @@
 #include <fstream>
 #include <iostream>
 #include <sstream>
+#include <list>
 #include <thread>
 #include <mutex>
 #include <condition_variable>
@@ -46,6 +47,9 @@ bool doForceNextInstructionWhileBroken = false;
 bool killed = false;
 bool doForceKillCommandThread = false;
 float minTimeBetweenInstructions = 0.0;
+// Vars
+bool useFileInputsInsteadOfStdIn = false;
+std::list<std::string> inputsFromFile;
 
 void forceKillCommandThread() {
 	doForceKillCommandThread = true;
@@ -67,6 +71,16 @@ void runNoGUI() {
 				Processor::setIsBroken(false);
 			}
 			Processor::runNextTask();
+			
+			// Case where we get input from file instead of from user interactively.
+			if (Processor::isWaitingForInput() && useFileInputsInsteadOfStdIn) {
+				if (inputsFromFile.size() == 0) {
+					std::cout << "ERROR: out of inputs from specified inputs file!"	<< std::endl;
+					break;
+				}
+				Processor::inputNumber(inputsFromFile.front());
+				inputsFromFile.pop_front();
+			}
 
 			if (!printedInputText && Processor::isWaitingForInput()) {
 				std::cout << "?in interrupt called, waiting for 'sendinput'... " << std::endl;
@@ -299,13 +313,28 @@ void runGUI() {
 	// Current num in text.
 	std::string numInText = "";
 	while (window.isOpen() && !killed) {
+		// Case where we get input from file instead of from user interactively.
+		{
+			std::unique_lock<std::mutex> lock(processorMutex);
+			if (Processor::isWaitingForInput() && useFileInputsInsteadOfStdIn) {
+				if (inputsFromFile.size() == 0) {
+					std::cout << "ERROR: out of inputs from specified inputs file!"	<< std::endl;
+					break;
+				}
+
+				Processor::inputNumber(inputsFromFile.front());
+				inputsFromFile.pop_front();
+			}
+		}
+
+
 		// Check for events.
 		while (const std::optional event = window.pollEvent()) {
 			// Close window if 'X' is pressed.
 			if (event->is<sf::Event::Closed>()) {
 				window.close();
 			}
-			
+
 			// Check for key presses.
 			if (const auto* keyPressed = event->getIf<sf::Event::KeyPressed>()) {
 				std::unique_lock<std::mutex> lock(processorMutex);
@@ -394,16 +423,19 @@ void runGUI() {
 		screen.flushScreenBuffer();
 		std::this_thread::yield();
 	}
-
+	window.close();
 	forceKillCommandThread();
-
 }
 
 // Debugger that runs on its own thread getting input from stdin.
 void runCommandLoop() {
 	std::string rawInput;
-	std::cout << "Shroomemu command console (type 'help' for command list):" << std::endl;
-	while (true) {
+	{
+		// Put here so we don't get interleaving
+		std::unique_lock<std::mutex> lock(processorMutex);
+		std::cout << "Shroomemu command console (type 'help' for command list):" << std::endl;
+	}
+	while (!killed) {
 		if (doForceKillCommandThread) {
 			return;
 		}
@@ -617,7 +649,8 @@ int main(int argc, char *argv[]) {
 	// Ensure we were given at least an input file as an argument, if not end program.
 	std::string usageMessage = " <input program> <optional arguments>\nOptional arguments:\n -t <time>       "
 		"Specify minimum time between instructions (in seconds).\n -n              Run in no-gui mode.\n"
-		" -b              Break immediately upon starting program.";
+		" -b              Break immediately upon starting program.\n"
+		" -i <file name>  Specify a file from which inputs are gathered, instead of having emulator user manually enter them";
 	if (argc < 2) {
 		std::cerr << "Error: invalid number of arguments!\nUsage: " << argv[0] << usageMessage << std::endl;
 		return -1;
@@ -642,14 +675,43 @@ int main(int argc, char *argv[]) {
 				else {
 					throw std::invalid_argument("Not enough arguments!");
 				}
+				i++;
 			}
-			catch (std::exception &e) { 
+			catch (std::exception&) { 
 				std::cerr << "Error: -t flag expects floating point time value.\nUsage: " << argv[0] 
 					<< usageMessage << std::endl;
 				return -1;
 			}
 		}
-		else if (strcmp(argv[i - 1], "-t")) {
+		else if (!strcmp(argv[i], "-i")) {
+			useFileInputsInsteadOfStdIn = true;
+
+			try {
+				if (argc - 2 > i) {
+					std::cout << "1" << std::endl;
+					throw std::invalid_argument("Not enough arguments!");
+				}
+
+				std::ifstream inputsFile(argv[i + 1]);
+				if (!inputsFile.is_open()) {
+					std::cout << "2" << std::endl;
+					throw std::invalid_argument("Invalid file!");
+				}
+
+				std::string inputNum;
+				while (inputsFile >> inputNum) {
+					inputsFromFile.push_back(inputNum);
+				}
+
+				i++;
+			}
+			catch (std::exception&) {
+				std::cerr << "Error: -i flag expects valid file name/path.\nUsage: " << argv[0] 
+					<< usageMessage << std::endl;
+				return -1;
+			}
+		}
+		else {
 			std::cerr << "Error: unknown flag " << argv[i] << "\nUsage: " << argv[0] << usageMessage 
 				<< std::endl;
 			return -1;
@@ -659,13 +721,13 @@ int main(int argc, char *argv[]) {
 	// Try to open machine code file.
 	std::ifstream codeFile(argv[1], std::ios::in|std::ios::binary);
 	// Make sure file was properly opened.
-	if (!codeFile.good()) {
-		std::cerr << "Error: invalid input file " << argv[1] << "\nUsage: " << argv[0] << usageMessage 
+	if (!codeFile.is_open()) {
+		std::cerr << "Error: invalid shroom16 emulator machine code file " << argv[1] << "\nUsage: " << argv[0] << usageMessage 
 			<< std::endl;
 		return -1;
 	}
 
-	// Now that we know we have a good file, load instructions into instruction memory.
+	// Now that we know we have an open file, load instructions into instruction memory.
 	Processor::loadMachineCode(codeFile);
 
 	std::thread commandThread(runCommandLoop);

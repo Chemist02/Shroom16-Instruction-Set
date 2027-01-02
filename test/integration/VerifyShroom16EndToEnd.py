@@ -60,25 +60,38 @@ def terminateEmulator(emuProcess):
     emuProcess.wait()
 
 if (__name__ == "__main__"):
-    if (len(sys.argv) != 5):
-        print("Expected usage: python VerifyShroom16EndToEnd <emulator binary file path> <program binary path> <rcon server ip address> <rcon server port>")
+    if (len(sys.argv) != 5 and len(sys.argv) != 7):
+        print("Expected usage: python VerifyShroom16EndToEnd <emulator binary file path> <program binary path> <rcon server ip address> <rcon server port> optional: <-i input file path>")
         exit()
 
     emuBinPath = sys.argv[1]
     programBinPath = sys.argv[2]
     serverIP = sys.argv[3]
     serverPort = int(sys.argv[4])
+
+    # Optional args
+    inputFile = ""
+    usingInputFile = False
+    if (len(sys.argv) == 7):
+        for i in range(5, len(sys.argv)):
+            if (sys.argv[i] == '-i'):
+                usingInputFile = True
+                if (i >= len(sys.argv) - 1):
+                    print("-i flag expects to be followed by file name!")
+                    exit()
+                inputFile = sys.argv[i + 1]
+
     serverPassword = getpass("Password for Minecraft rcon server:")
+
+    emuProcessArgs = [emuBinPath, programBinPath, "-b", "-n"]
+    if (usingInputFile):
+        emuProcessArgs.append("-i")
+        emuProcessArgs.append(inputFile)
 
     # Here, we should start up the emulator in debug mode and check that the initial state in the emulator matches the current state of the register file
     # If not, print a message explaining the difference and exit
     emuProcess = subprocess.Popen(
-        [
-            emuBinPath,
-            programBinPath,
-            "-b",
-            "-n"
-        ],
+        emuProcessArgs,
         stdin=subprocess.PIPE,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
